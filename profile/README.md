@@ -40,4 +40,4 @@ Read more in the [docs](https://nearhost.dev/docs/).
 | [landing](https://github.com/nearhost/landing) | The website and documentation at [nearhost.dev](https://nearhost.dev). |
 | [homebrew-tap](https://github.com/nearhost/homebrew-tap) | The Homebrew cask. |
 
-Nearhost is open source under the MIT licence, for macOS, Linux and Windows.
+Nearhost is open source under the MIT licence, for macOS, Linux and Windows. Security scanning is provided by [Snyk](https://snyk.io/) through its open source programme.
