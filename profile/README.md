@@ -37,6 +37,7 @@ Read more in the [docs](https://nearhost.dev/docs/).
 | --- | --- |
 | [nearhost](https://github.com/nearhost/nearhost) | The terminal app and command line tool, written in Go, and the `@nearhost/cli` npm package. Issues and releases live here. |
 | [presets](https://github.com/nearhost/presets) | The official preset registry: what Nearhost knows about Docker Compose, Laravel, Laravel Sail and Vite. |
+| [herdr](https://github.com/nearhost/herdr) | Nearhost's panel for the [Herdr](https://herdr.dev) desktop app, which `nearhost herdr install` puts in place. |
 | [landing](https://github.com/nearhost/landing) | The website and documentation at [nearhost.dev](https://nearhost.dev). |
 | [homebrew-tap](https://github.com/nearhost/homebrew-tap) | The Homebrew cask. |
 
